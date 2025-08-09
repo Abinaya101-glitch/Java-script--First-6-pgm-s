@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1>Register form</h1>
+        <form id="registrationform" onsubmit="validateForm">
+        <label for="name">Name: </label><br>
+        <input type="type" name="name" id="name" required />
+        <div id="nameerror" class="error"></div>
+        <br/> <br/>
+
+        <label for="password">password: </label><br>
+        <input type="type" name="password" id="password" required />
+        <div id="passworderror" class="error"></div>
+        <br/> <br/>
+
+        <label for="email">E-mail: </label><br>
+        <input type="type" name="email" id="email" required />
+        <div id="emailerror" class="error"></div>
+        <br/> <br/>
+
+        <label for="number">Phone Number: </label><br>
+        <input type="text" name="number" id="number" required />
+        <div id="numbererror" class="error"></div>
+        <br/> <br/>
+
+        <button type="submit">Submit</button>
+    </form>
+    </center>
+    <script src="./validate.js"></script>
+</body>
+</html>
